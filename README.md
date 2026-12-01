@@ -30,6 +30,6 @@ System Diagnostics:
    Network: ONLINE
 
 *** BIOS HANDOFF COMPLETE ***
-Gabriel OS Ready.
+Backstage OS Ready.
 C:\>
 ```
